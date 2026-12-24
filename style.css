@@ -1,0 +1,30 @@
+body {
+    color: hsl(184, 98%, 50%);;
+    background-color: rgb(59, 3, 3);
+    text-align: center;
+    margin: 0;
+    padding: 0 20px;
+    min-height: 100vh;
+    h1, h2, p {
+  text-shadow: 0 0 10px gold;
+}
+}
+img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(2, 154, 214, 0.788);
+  transition: 0.4s;
+}
+footer {
+  position: sticky;
+  bottom: 0;
+}
+a {
+    color: white;
+    background-color: rgb(99, 65, 93);
+    padding: 10px;
+    text-decoration: none;
+    text-shadow: 0 0 10px gold;
+  }
+ 
