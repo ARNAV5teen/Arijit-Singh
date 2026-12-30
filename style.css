@@ -1,4 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap");
 body {
+    font-family: "Lavishly Yours", cursive;
     color: hsl(184, 98%, 50%);
     background-color: rgb(59, 3, 3);
     text-align: center;
