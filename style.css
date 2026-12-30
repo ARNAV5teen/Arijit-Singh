@@ -1,13 +1,14 @@
 body {
-    color: hsl(184, 98%, 50%);;
+    color: hsl(184, 98%, 50%);
     background-color: rgb(59, 3, 3);
     text-align: center;
     margin: 0;
     padding: 0 20px;
     min-height: 100vh;
-    h1, h2, p {
-  text-shadow: 0 0 10px gold;
 }
+
+h1, h2, p {
+    text-shadow: 0 0 10px red;
 }
 img {
   width: 100%;
